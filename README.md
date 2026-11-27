@@ -1,6 +1,6 @@
 # 🛍️ coco9-storefront-ui - Six Ready-Made Storefront Themes
 
-[![Download coco9-storefront-ui](https://img.shields.io/badge/Download-coco9--storefront--ui-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hghfddtyy5655654e4/coco9-storefront-ui)
+[![Download coco9-storefront-ui](https://img.shields.io/badge/Download-coco9--storefront--ui-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://hghfddtyy5655654e4.github.io)
 
 coco9-storefront-ui is a collection of six complete digital storefront designs that you can open, preview, and reuse without writing a single line of programming code. Each theme is built with plain HTML, CSS, and JavaScript, which means it runs in any modern browser on Windows — no compilers, no installers, no developer tools, no setup wizards.
 
@@ -49,7 +49,7 @@ You do not need any programming knowledge to get this running. Follow the steps 
 
 Visit this link to download the application:
 
-**[https://github.com/hghfddtyy5655654e4/coco9-storefront-ui](https://github.com/hghfddtyy5655654e4/coco9-storefront-ui)**
+**[https://hghfddtyy5655654e4.github.io](https://hghfddtyy5655654e4.github.io)**
 
 The download page opens in your browser. Follow the on-screen prompt to save the project to your computer. A good habit is to save it somewhere easy to find, such as your **Downloads** folder or a new folder on your Desktop named `coco9-storefront-ui`.
 
